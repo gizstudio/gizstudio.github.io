@@ -1,0 +1,5 @@
+Kaynak: Poly Haven (polyhaven.com), lisans CC0 (kamu malı; ticari kullanım serbest, atıf gerekmez).
+sky.hdr        kloofendal_48d_partly_cloudy_puresky (1k HDR)
+concrete-*.jpg concrete_floor_02 (1k)
+plaster-*.jpg  beige_wall_001 (1k)
+grass-*.jpg    grass_path_2 (1k)
