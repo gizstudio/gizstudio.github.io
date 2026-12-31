@@ -1,0 +1,1 @@
+var e={name:`İmalat3B`,shortName:`İmalat3B`,company:{name:`GİZ Teknoloji`,url:`https://gizteknoloji.com.tr`},tagline:{tr:`Tasarla, fiyatla, üret.`,en:`Design, quote, produce.`},domain:`konfigurator.local`,supportEmail:`destek@konfigurator.local`,logo:{mark:`/brand/logo-mark.svg`},color:{hue:200,primaryHex:`#007980`}};export{e as t};
